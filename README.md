@@ -8,7 +8,7 @@
 
 ### About Me
 
-- Building full-stack systems & automated trading bots (**NestJS, React, PostgreSQL, TradingView, Pine Script, MT5, Telegram Bot**)
+- Building full-stack systems & automated trading bots (**NestJS, React, PostgreSQL, Pine Script, MT5**)
 - Focused on systematic trading, market structure analysis & **private fund management**
 - All of my projects are available at [github.com/masterquanh06](https://github.com/masterquanh06)
 - Reach out via [quanganhdang2004@gmail.com](mailto:quanganhdang2004@gmail.com)
@@ -19,8 +19,12 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,react,nextjs,tailwind,postgres,prisma,mongodb,graphql,docker,aws,git&theme=dark&perline=7" alt="Engineering Tech Stack" />
+</p>
+
+<p align="center">
+  <sub>Trading &amp; Automation</sub>
   <br />
-  <img src="./assets/trading-stack.svg" height="48" alt="TradingView, MetaTrader 5, Pine Script, Telegram Bot" />
+  <img src="./assets/trading-stack.svg" height="48" alt="TradingView, MetaTrader 5, Telegram Bot" />
 </p>
 
 <br />
