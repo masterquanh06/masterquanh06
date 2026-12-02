@@ -255,6 +255,9 @@
       72%  { opacity: 0.4; }
       100% { transform: translateY(-78px); opacity: 0; }
     }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
   </style>
 
   <g clip-path="url(#header-clip)">
